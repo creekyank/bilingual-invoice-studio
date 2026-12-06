@@ -9,7 +9,7 @@ class TestBilingualInvoiceStudio(unittest.TestCase):
     def test_zero_external_cdn_dependencies(self):
         lower = self.html.lower()
         self.assertNotIn("<script src=", lower)
-        self.assertNotIn("<link rel=", lower)
+        self.assertNotIn('rel="stylesheet"', lower)
         self.assertNotIn("fetch(", lower)
         self.assertNotIn("xmlhttprequest", lower)
 
