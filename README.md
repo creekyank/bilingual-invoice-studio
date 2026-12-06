@@ -13,16 +13,17 @@ A **100% offline, single-file HTML5/CSS/JS** Quotation, Invoice & Receipt genera
 - **Clean PDF Print Layout**: Dedicated `@media print` CSS hides all buttons and exports crisp, client-ready PDF invoices.
 - **JSON Import & Export + Dark Mode**: Back up or reuse recurring client templates cleanly.
 
-## Quick Start / 快速使用
+## Live Demo & Quick Start / 在线演示与快速使用
 
-1. Download or clone this repository.
+- **Live Demo (GitHub Pages)**: `https://creekyank.github.io/bilingual-invoice-studio/`
+- **Repository**: `https://github.com/creekyank/bilingual-invoice-studio`
+
+1. Download or clone this repository (`git clone https://github.com/creekyank/bilingual-invoice-studio.git`).
 2. Open `index.html` in any modern browser (Chrome / Edge / Safari / Firefox).
 3. Edit your studio info, line items, and deposit ratio, then click **Print / Save PDF**.
 
-### Deploy Free Live Demo on GitHub Pages
-1. Push this repo to GitHub.
-2. Go to **Settings -> Pages -> Source: Deploy from a branch (`main` / `/root`)**.
-3. Your live interactive demo URL is ready in ~30 seconds!
+### Related Open-Source Tool
+- **[Messy CSV & Excel Cleaner + HTML Audit Report](https://github.com/creekyank/messy-csv-excel-cleaner)** — Zero-dependency Python spreadsheet cleaner & visual audit report generator.
 
 ## Automated Verification / 自动化测试
 
